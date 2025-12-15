@@ -1,0 +1,107 @@
+# --------------------------
+# VS CODE EXTENSION PROJECT
+# --------------------------
+
+# Node modules
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Compiled extension output
+dist/
+out/
+*.vsix
+
+# TypeScript
+*.tsbuildinfo
+
+# VSCode workspace settings
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Coverage reports
+coverage/
+lcov.info
+
+# Logs
+*.log
+logs/
+
+# --------------------------
+# PYTHON SLM TRAINING PROJECT
+# --------------------------
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model checkpoints (large files)
+models/
+!models/.keep  # if you want to keep folder only
+
+# Tokenizer artifacts
+tokenizer/
+!tokenizer/.keep
+
+# Training data cache
+.cache/
+datasets/
+
+# HuggingFace transformer caches
+~/.cache/huggingface/
+huggingface/
+
+# Torch checkpoints
+*.pt
+*.bin
+*.safetensors
+
+# --------------------------
+# OS / EDITOR JUNK
+# --------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# --------------------------
+# ENVIRONMENT CONFIG
+# --------------------------
+
+# Dotenv / secrets
+.env
+.env.local
+.env.*.local
+
+# Sensitive config
+secret.key
+*.pem
+*.key
+
+# --------------------------
+# OPTIONAL: IGNORE TRAINING INPUTS
+# --------------------------
+# Uncomment if you want to keep training data private
+# data/instructions.jsonl

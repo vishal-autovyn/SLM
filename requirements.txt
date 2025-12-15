@@ -1,0 +1,7 @@
+
+torch>=2.0.0
+transformers>=4.40.0
+datasets>=2.19.0
+tokenizers>=0.15.0
+accelerate>=0.30.0
+sentencepiece>=0.1.99

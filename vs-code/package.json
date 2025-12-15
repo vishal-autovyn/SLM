@@ -1,0 +1,55 @@
+{
+  "name": "vscode-slm",
+  "displayName": "Secure Python SLM",
+  "description": "Inline secure-code suggestions and quick fixes powered by your on-prem SLM",
+  "version": "0.1.0",
+  "publisher": "autovyn",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onLanguage:python",
+    "onCommand:slm.fixSelection"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "slm.fixSelection",
+        "title": "SLM: Fix Selection"
+      }
+    ],
+    "configuration": {
+      "type": "object",
+      "title": "SLM Configuration",
+      "properties": {
+        "slm.apiUrl": {
+          "type": "string",
+          "default": "http://localhost:8000/suggest",
+          "description": "URL of the SLM suggest endpoint"
+        },
+        "slm.maxTokens": {
+          "type": "number",
+          "default": 200,
+          "description": "Max tokens to request from the SLM"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "build": "tsc -p ./",
+    "watch": "tsc -w -p ./",
+    "pretest": "npm run build",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/node-fetch": "^2.6.13",
+    "@types/vscode": "^1.70.0",
+    "typescript": "^4.8.4"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0",
+    "vscode-test": "^1.6.1"
+  }
+}
